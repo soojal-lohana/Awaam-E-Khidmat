@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AWAAM-E-KHIDMAT | Report it. Rank it. Fix it. Prove it.</title>
+<style>
+:root{--bg:#f7faf9;--card:#ffffff;--ink:#14231f;--muted:#4b5f59;--line:#d5e2de;--accent:#0f766e;--accent-ink:#ffffff;--tint:#e3f3f0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1815;--card:#15231f;--ink:#e8f2ef;--muted:#9bb2ab;--line:#2a3d37;--accent:#2dd4bf;--accent-ink:#06201b;--tint:#16322c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1815;--card:#15231f;--ink:#e8f2ef;--muted:#9bb2ab;--line:#2a3d37;--accent:#2dd4bf;--accent-ink:#06201b;--tint:#16322c;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:12px;flex-wrap:wrap}
+nav b{font-size:15px;letter-spacing:.04em}
+nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-size:14px}
+.hero{padding:56px 0 48px;text-align:center}
+.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.15;margin:0 0 16px}
+.hero h1 span{color:var(--accent)}
+.hero p{max-width:620px;margin:0 auto 24px;color:var(--muted);font-size:18px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:600;margin:4px}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+section{padding:40px 0}
+h2{font-size:26px;margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 24px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.num{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--tint);color:var(--accent);font-weight:700;align-items:center;justify-content:center;margin-bottom:10px}
+.band{background:var(--tint);border-radius:16px;padding:28px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.table{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:14.5px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600}
+footer{padding:32px 0 40px;color:var(--muted);font-size:14px;text-align:center;border-top:1px solid var(--line);margin-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b style="display:flex;align-items:center;gap:10px"><svg width="30" height="30" viewBox="0 0 512 512" aria-hidden="true"><circle cx="256" cy="256" r="256" fill="#0f766e"/><path d="M256 428 C190 348 136 298 136 218 A120 120 0 1 1 376 218 C376 298 322 348 256 428 Z" fill="#ffffff"/><circle cx="256" cy="218" r="68" fill="#f59e0b"/><path d="M224 220 L249 245 L292 196" fill="none" stroke="#0b4f4a" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg>AWAAM-E-KHIDMAT</b><div><a href="#problem">Problem</a><a href="#how">How it works</a><a href="#features">Features</a><a href="#different">Why different</a><a href="#about">About</a></div></nav>
+
+<header class="hero">
+<svg width="110" height="110" viewBox="0 0 512 512" role="img" aria-label="AWAAM-E-KHIDMAT logo" style="margin-bottom:16px"><circle cx="256" cy="256" r="256" fill="#0f766e"/><circle cx="256" cy="256" r="236" fill="none" stroke="#5eead4" stroke-opacity="0.45" stroke-width="4"/><ellipse cx="256" cy="438" rx="78" ry="13" fill="#052e2b" fill-opacity="0.35"/><path d="M256 428 C190 348 136 298 136 218 A120 120 0 1 1 376 218 C376 298 322 348 256 428 Z" fill="#ffffff"/><circle cx="256" cy="218" r="68" fill="#f59e0b"/><path d="M224 220 L249 245 L292 196" fill="none" stroke="#0b4f4a" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<h1>Report it. Rank it. <span>Fix it. Prove it.</span></h1>
+<p>An app for Karachi where one photo of an open gutter, a leaking pipe or a damaging road bump is checked by AI, sent to the right agency, and confirmed once it is repaired.</p>
+<a class="btn" href="#how">See how it works</a><a class="btn alt" href="#about">About the project</a>
+</header>
+
+<section id="problem">
+<h2>The problem</h2>
+<p class="lead">Karachi residents pass the same broken spots on the same routes every day: open gutters, leaking pipelines and road bumps that wear out car suspension. Reporting tools and helplines exist, but a report is only a complaint. Nobody checks whether it is real, how dangerous it is, or whether the repair was actually done.</p>
+</section>
+
+<section id="how">
+<h2>How it works</h2>
+<p class="lead">Four steps, about ten seconds for the citizen.</p>
+<div class="grid">
+<div class="card"><div class="num">1</div><h3>Snap</h3><p>Take a photo of the problem. The app adds your location automatically.</p></div>
+<div class="card"><div class="num">2</div><h3>Check</h3><p>AI recognises the problem type and scores how dangerous it is.</p></div>
+<div class="card"><div class="num">3</div><h3>Send</h3><p>Duplicate reports are merged and the case goes to the right agency, such as KMC or KW&amp;SC.</p></div>
+<div class="card"><div class="num">4</div><h3>Prove</h3><p>After repair, someone nearby uploads an “after” photo and AI compares it with the “before”.</p></div>
+</div>
+</section>
+
+<section id="features">
+<h2>Features</h2>
+<div class="grid">
+<div class="card"><h3>AI photo detection</h3><p>Filters out wrong or fake reports and labels each problem.</p></div>
+<div class="card"><h3>Severity ranking</h3><p>An open manhole on a school route ranks above a small crack.</p></div>
+<div class="card"><h3>Duplicate merging</h3><p>Forty reports of the same gutter become one case with “40 reports”.</p></div>
+<div class="card"><h3>Auto-routing</h3><p>Cases reach the responsible body, so reports are not lost between departments.</p></div>
+<div class="card"><h3>Proof of fix</h3><p>Before-and-after photos show whether the work really happened.</p></div>
+<div class="card"><h3>Live status</h3><p>Reporters follow their case and can reopen it if the problem remains.</p></div>
+</div>
+</section>
+
+<section class="band" id="who">
+<h2>Who it is for</h2>
+<div class="cols">
+<div><h3>Citizens</h3><p>Commuters, students and office workers who want a simple way to report and see results. Free to use.</p></div>
+<div><h3>Agencies</h3><p>KMC, KW&amp;SC and town offices get verified, ranked, duplicate-free reports and a map dashboard of where work is needed.</p></div>
+</div>
+</section>
+
+<section id="different">
+<h2>Why it is different</h2>
+<p class="lead">Complaint tools already exist. AWAAM-E-KHIDMAT adds the steps they leave out.</p>
+<div class="table"><table>
+<tr><th>Step</th><th>Typical complaint tool</th><th>AWAAM-E-KHIDMAT</th></tr>
+<tr><td>Collect photo and location</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>AI check of the photo</td><td>No</td><td>Yes</td></tr>
+<tr><td>Rank by danger</td><td>No</td><td>Yes</td></tr>
+<tr><td>Merge duplicate reports</td><td>No</td><td>Yes</td></tr>
+<tr><td>Verify the repair with an “after” photo</td><td>No</td><td>Yes</td></tr>
+</table></div>
+</section>
+
+<section id="about">
+<h2>About the project</h2>
+<p class="lead">AWAAM-E-KHIDMAT is a student startup concept by Soojal, SZABIST Karachi Campus, built for the Entrepreneurship course. It is currently at the idea and prototype stage, so the app is not yet available to download.</p>
+</section>
+
+<footer><p>AWAAM-E-KHIDMAT · Student project, Karachi</p><p><a href="https://www.instagram.com/soojal_l0hana" style="color:var(--accent)">Instagram</a> · <a href="https://www.facebook.com/share/1EEKRLT6xu/" style="color:var(--accent)">Facebook</a> · <a href="https://www.linkedin.com/in/soojal-lohana-87527331b" style="color:var(--accent)">LinkedIn</a> · <a href="https://wa.me/923321022703" style="color:var(--accent)">WhatsApp</a></p></footer>
+</div>
+</body>
+</html>
